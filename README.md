@@ -142,6 +142,10 @@ Send it as `Authorization: Bearer <apiKey>`. Keys raise limits and attribute boo
 { "origin": "ABJ", "destination": "CDG", "departureDate": "2026-12-18", "returnDate": "2027-01-05", "flexDays": 3, "currency": "XOF" }
 ```
 
+## Recipes
+
+- [Plan a trip with Agent Flights, preview it with Kling AI](docs/recipes/kling-ai-travel-preview.md)
+
 ## Privacy Policy
 
 Agent Flights receives only the tool arguments your agent sends (route, dates, passengers, cabin, currency), plus IP address and client name for rate limits. It collects no traveller names, IDs, payment data or conversation history. Search caches expire within about 24 hours; usage counters within 3 days. Full policy: https://lowest.flights/privacy · Terms: https://lowest.flights/terms
