@@ -2,7 +2,7 @@
 
 # Agent Flights MCP
 
-> **Archived, 18 Nov 2026.** Development of this package moved into the main Agent Flights repository (`princemuichkine/agent-flights`, folder `mcp/`). This repo stays public and read-only so existing installs and directory listings keep working. Nothing changes for users: the npm package is still `agent-flights-mcp`, the registry name is still `flights.lowest/agent-flights`, and the remote server is still `https://lowest.flights/mcp`. Questions: babacar@lomi.africa.
+> **Archived, 18 Nov 2026.** Development of this package moved into the main Agent Flights repository (`princemuichkine/agent-flights`, folder `mcp/`). This repo stays public and read-only so existing installs and directory listings keep working. Nothing changes for users: the npm package is still `agent-flights-mcp`, the registry name is still `flights.lowest/agent-flights`, and the remote server is still `https://lowest.flights/mcp`. Questions: babacar@lowest.flights.
 
 <p align="center">
   <a href="https://cursor.com/en/install-mcp?name=agent-flights&config=eyJ1cmwiOiAiaHR0cHM6Ly9sb3dlc3QuZmxpZ2h0cy9tY3AifQ=="><img src="https://cursor.com/deeplink/mcp-install-dark.svg" alt="Add to Cursor" height="32"></a>
